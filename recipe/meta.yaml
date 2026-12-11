@@ -3,7 +3,7 @@
 
 package:
   name: r-akima
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c8447c47c4c7d43e50807d637b49efa8aa9dff5919915b61fcf61950859db6c8
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
